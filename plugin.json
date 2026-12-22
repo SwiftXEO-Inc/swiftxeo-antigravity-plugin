@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "swiftxeo",
+  "displayName": "SwiftXEO",
+  "version": "1.0.29",
+  "description": "Draft social posts, blog articles, email newsletters, and Studio visuals in your Brand Voice, with mandatory human Queue approval before publishing.",
+  "logo": "assets/logo.png",
+  "license": "Proprietary",
+  "author": {
+    "name": "SwiftXEO, Inc.",
+    "url": "https://www.swiftxeo.com"
+  },
+  "homepage": "https://www.swiftxeo.com",
+  "keywords": [
+    "social media",
+    "posts",
+    "approval",
+    "content planning",
+    "marketing"
+  ],
+  "suggestedPrompts": [
+    "Set up my brand voice",
+    "Turn my latest video into posts",
+    "Plan a week of posts"
+  ]
+}
